@@ -45,7 +45,8 @@ Natural-language queries over Indian legal material. Outputs pass through an aud
 | File | Purpose |
 |------|---------|
 | `README.md` | This document — public architecture overview |
-| `VidhiSethu_System_Design.docx` | Detailed design export for reviewers (admissions / mentors). **Not runnable code.** |
+
+A detailed system-design export (`VidhiSethu_System_Design.docx`) is available on request for reviewers; it is **not** stored in this public repo.
 
 ## Links
 
