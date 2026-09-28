@@ -2,7 +2,7 @@
 
 **Indian-legal research assistant** — retrieval-augmented generation with a **citation-audit** layer so answers stay grounded in sources.
 
-> **This repository is public architecture documentation only.** The application codebase is **closed source** while the product is in **closed beta**. Nothing here is a runnable deployment of the product.
+> **This repository is public architecture documentation only.** The application codebase is **closed source** while the product is in **closed beta**. Nothing here is a runnable deployment of the product. The product is being refined with informal feedback from two law agencies and three lawyers.
 
 ## What VidhiSethu does
 
@@ -35,7 +35,7 @@ Natural-language queries over Indian legal material. Outputs pass through an aud
 |-------|------|
 | **Frontend** | Next.js 14 — query UI, citation display, audit status |
 | **API** | FastAPI — orchestration, auth, retrieval, audit gating |
-| **Vector store** | Qdrant — chunked Indian legal corpus (~1,300+ instruments indexed in production) |
+| **Vector store** | Qdrant — chunked Indian legal corpus (~1,300+ instruments indexed in the closed-beta deployment) |
 | **Cache** | Redis — session + hot retrieval paths |
 | **LLM** | Ollama (Llama 3 8B family) — local inference; Groq used in some deployments |
 | **Audit** | Post-generation citation check — unsupported claims removed before response ships |
@@ -59,4 +59,4 @@ For demo requests or architecture discussions, use the email on the [personal si
 
 ---
 
-Documentation in this repository is shared for transparency. The closed-source application and production deployment are **not** licensed here.
+Documentation in this repository is shared for transparency. The closed-source application and its deployment are **not** licensed here.
